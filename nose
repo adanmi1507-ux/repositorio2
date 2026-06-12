@@ -1,0 +1,10 @@
+meme_dict = {
+            ":)": " feliz ",
+            "xd": "Una respuesta común a algo gracioso",
+            }
+word= input ("escibe que palabra moderna que entiendas (utiliza mayusculas):")
+
+if word in meme _dict.keys():
+  print(meme _dict[word])
+else:
+  print(no)
